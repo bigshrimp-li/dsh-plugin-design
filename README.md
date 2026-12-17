@@ -8,6 +8,10 @@ DeepSeek Harness 的多插件仓库。每个插件独立安装、测试和维护
 | [目标日程](plugins/okr-schedule/README.md) | `plugins/okr-schedule` | `@local/okr-schedule` | 实验插件 |
 | [会话可视化](plugins/agent-session-visualizer/README.md) | `plugins/agent-session-visualizer` | `@local/agent-session-visualizer` | 实验插件 |
 
+## 独立命令行工具
+
+[画中寻诗](tools/poemgame/README.md) 用 Python 生成古诗田字格游戏，输出可离线游玩的单文件 HTML。可在仓库根目录运行 `./tools/poemgame/poemgame --help`，无需安装 DSH。Agent 调用方式见 [SKILL.md](tools/poemgame/SKILL.md)。
+
 ## 安装
 
 前提：Node.js ≥ 20、npm、已安装 DSH，并且 `dsh` 在 PATH 中。Design 的渲染和浏览器测试还需要 Chrome、Chromium 或 Edge。

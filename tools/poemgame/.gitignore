@@ -1,0 +1,18 @@
+# Projects live beside the CLI on some machines. Only track source directories.
+/*/
+!/catalog/
+!/src/
+!/template/
+!/tests/
+!/provenance/
+
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.env*
+history/
+proof/
+dist/
+usage.jsonl
+cost.json

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src @@MEDIA@@; connect-src 'none'">
+<title>诗画长卷</title>
+<style>
+@font-face{font-family:Brush;src:url(data:font/woff2;base64,@@TITLE@@)}
+@font-face{font-family:Song;src:url(data:font/woff2;base64,@@SONG@@);font-weight:400 900}
+@@CSS@@
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><span class="seal" aria-hidden="true">诗</span><h1 id="name"></h1><span class="sub">古诗交叉填字</span></div>
+ <nav>
+  @@CONTROLS@@
+  <button id="help"></button>
+  <button id="expand" aria-label="进入全屏"></button>
+ </nav>
+</header>
+<main>
+<section id="painting" aria-label="画卷">
+ <div id="scene"></div><canvas id="snow" aria-hidden="true"></canvas>
+ <div id="pins"></div>
+ <div id="guide"><i data-icon="hand"></i><span>点画中朱印，入景猜诗</span></div>
+ <div id="detail" hidden>
+  <button id="back"><i data-icon="back"></i>返回画卷</button>
+  <div class="cluebox">
+   <div class="row">
+    <h2><span id="number"></span><span id="sceneTitle"></span></h2>
+    <button id="more" class="small" aria-controls="clue2"></button>
+   </div>
+   <div id="clue1"></div><div id="clue2" hidden></div>
+  </div>
+ </div>
+</section>
+<aside>
+ <div class="summary"><div class="row">
+  <h2><i data-icon="grid"></i>田字诗笺</h2>
+  <div class="stats">已解 <strong id="solved">0</strong><span id="count"></span></div>
+ </div><div id="meter"></div></div>
+ <div id="boardspace"><div id="board" aria-label="交叉田字格"></div></div>
+ <div id="entry">
+  <div class="row"><label for="answer" id="prompt">写下诗句</label><button class="link" id="another"><i data-icon="shuffle"></i>随机一题</button></div>
+  <div id="pattern" aria-label="本句已知字" hidden></div>
+  <form id="answerform"><input id="answer" type="text" lang="zh-CN" autocomplete="off" spellcheck="false" placeholder="输入任意一句诗" enterkeyhint="done"><button id="submit">落墨</button></form>
+  <div id="feedback" role="status"></div>
+ </div>
+ <div id="finished" hidden><h2>满卷皆诗</h2><button id="recap">查看本卷</button></div>
+ <footer><button id="library"><i data-icon="book"></i>诗集</button><span>·</span><button id="restart"><i data-icon="reset"></i>重来</button><button id="reveal" hidden>赏原诗</button></footer>
+</aside>
+</main>
+<dialog id="modal"><div id="inside"></div><button id="close" aria-label="关闭"><i data-icon="x"></i></button></dialog>
+<div id="toast" role="status"></div>
+<script id="script" type="application/json">@@DATA@@</script>
+<script>
+@@LAND@@
+@@GAME@@
+</script>
+<!-- Font copyright and licences
+@@LICENSE@@
+-->
+</body>
+</html>
