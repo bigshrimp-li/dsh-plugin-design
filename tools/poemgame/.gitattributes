@@ -1,0 +1,5 @@
+# Keep the embedded template and upstream font licenses byte-stable across checkouts.
+template/* text eol=lf
+template/*.woff2 binary
+template/OFL*.txt -text whitespace=-blank-at-eol
+poemgame text eol=lf

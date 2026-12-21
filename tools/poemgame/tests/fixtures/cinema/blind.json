@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "01",
+      "guess": "雪晴云淡日光寒",
+      "ambiguous": false
+    },
+    {
+      "id": "02",
+      "guess": "北风吹雁雪纷纷",
+      "ambiguous": false
+    },
+    {
+      "id": "03",
+      "guess": "雪拥蓝关马不前",
+      "ambiguous": false
+    },
+    {
+      "id": "04",
+      "guess": "夜深知雪重",
+      "ambiguous": false
+    },
+    {
+      "id": "05",
+      "guess": "日暮诗成天又雪",
+      "ambiguous": false
+    },
+    {
+      "id": "06",
+      "guess": "急雪舞回风",
+      "ambiguous": false
+    },
+    {
+      "id": "07",
+      "guess": "大雪满弓刀",
+      "ambiguous": false
+    },
+    {
+      "id": "08",
+      "guess": "独钓寒江雪",
+      "ambiguous": false
+    },
+    {
+      "id": "09",
+      "guess": "风雪夜归人",
+      "ambiguous": false
+    },
+    {
+      "id": "10",
+      "guess": "忽如一夜春风来",
+      "ambiguous": false
+    },
+    {
+      "id": "11",
+      "guess": "遥知不是雪",
+      "ambiguous": false
+    },
+    {
+      "id": "12",
+      "guess": "晚来天欲雪",
+      "ambiguous": false
+    }
+  ]
+}
